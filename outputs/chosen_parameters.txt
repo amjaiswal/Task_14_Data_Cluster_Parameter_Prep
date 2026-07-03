@@ -1,0 +1,18 @@
+
+Selected Features:
+['alcohol', 'malic_acid', 'color_intensity', 'proline']
+
+Scaling:
+StandardScaler
+
+PCA Components:
+2
+
+Best K:
+3
+
+Silhouette Score:
+0.39435917356359707
+
+Random Seed:
+42
